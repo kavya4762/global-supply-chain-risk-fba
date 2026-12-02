@@ -16,19 +16,14 @@ import seaborn as sns
 
 """
 
-df = pd.read_csv("/content/drive/MyDrive/UoS/Sem 1/Fund_BA/Project/Dataset/Raw/global_supply_chain_risk_2026.csv")
+df = pd.read_csv("global_supply_chain_risk_2026.csv")
 df
 
 df.head()
-
 df.tail()
-
 df.info()
-
 df.isna().sum()
-
 df.describe().round(2)
-
 dup = df.duplicated().sum()
 print("No. of duplicates: ",dup)
 
