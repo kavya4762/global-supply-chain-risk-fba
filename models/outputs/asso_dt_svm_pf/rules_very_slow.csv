@@ -1,0 +1,27 @@
+Antecedent,Consequent,Support,Confidence,Lift
+Transport_Mode=Sea AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.044,0.8593749999999999,6.820436507936507
+Distance_Band=Very Long AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0388,0.7106227106227107,5.639862782719926
+Distance_Band=Long AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0406,0.6904761904761905,5.479969765684051
+Transport_Mode=Rail AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.03,0.641025641025641,5.087505087505087
+Risk_Band=Severe AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0262,0.5695652173913044,4.520358868184956
+Product_Category=Textiles AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0234,0.5416666666666666,4.298941798941798
+Product_Category=Perishables AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0216,0.5373134328358209,4.264392324093817
+Transport_Mode=Road AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.025,0.5274261603375529,4.185921907440895
+Product_Category=Pharmaceuticals AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0208,0.5252525252525252,4.168670835337502
+Fuel_Band=High AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0324,0.5242718446601942,4.160887656033287
+Reliability_Band=High AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0412,0.5188916876574308,4.118187997281196
+Weather_Condition=Hurricane AND Weight_Band=Light,Lead_Time_Band=Very Slow,0.0314,0.5097402597402597,4.045557616986188
+Risk_Band=High AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.027,0.5018587360594795,3.983005841741901
+Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.099,0.5,3.9682539682539684
+Weather_Condition=Hurricane AND Weight_Band=Medium,Lead_Time_Band=Very Slow,0.0348,0.4957264957264957,3.9343372676706005
+Weather_Condition=Hurricane AND Weight_Band=Heavy,Lead_Time_Band=Very Slow,0.0328,0.49546827794561943,3.9322879202033287
+Risk_Band=Medium AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0254,0.4941634241245136,3.9219319374961397
+Fuel_Band=Low AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0342,0.49279538904899134,3.911074516261836
+Reliability_Band=Medium AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0278,0.487719298245614,3.8707880813143967
+Reliability_Band=Low AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.03,0.48701298701298695,3.8651824366110077
+Fuel_Band=Medium AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0324,0.48502994011976047,3.849443969204448
+Transport_Mode=Sea AND Weather_Condition=Storm,Lead_Time_Band=Very Slow,0.0224,0.45161290322580644,3.5842293906810037
+Risk_Band=Low AND Weather_Condition=Hurricane,Lead_Time_Band=Very Slow,0.0204,0.4358974358974359,3.4595034595034595
+Distance_Band=Very Long AND Transport_Mode=Sea,Lead_Time_Band=Very Slow,0.0284,0.4057142857142857,3.219954648526077
+Distance_Band=Long AND Transport_Mode=Sea,Lead_Time_Band=Very Slow,0.0256,0.382089552238806,3.0324567638000475
+Risk_Band=Severe AND Transport_Mode=Sea,Lead_Time_Band=Very Slow,0.0202,0.31761006289308175,2.5207147848657283

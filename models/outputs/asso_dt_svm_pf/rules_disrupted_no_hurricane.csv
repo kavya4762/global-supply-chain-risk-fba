@@ -1,0 +1,23 @@
+Antecedent,Consequent,Support,Confidence,Lift
+Reliability_Band=Medium AND Weather_Condition=Storm,Disruption=Disrupted,0.051,0.8146964856230031,1.3298995847584119
+Weather_Condition=Storm AND Weight_Band=Light,Disruption=Disrupted,0.0546,0.8100890207715133,1.3223784211092284
+Fuel_Band=Low AND Weather_Condition=Storm,Disruption=Disrupted,0.0546,0.8053097345132744,1.314576778506814
+Weather_Condition=Storm,Disruption=Disrupted,0.1594,0.7954091816367265,1.298415249162139
+Fuel_Band=Medium AND Weather_Condition=Storm,Disruption=Disrupted,0.0516,0.7938461538461539,1.2958637836208844
+Weather_Condition=Storm AND Weight_Band=Heavy,Disruption=Disrupted,0.0522,0.7909090909090909,1.2910693615884603
+Fuel_Band=High AND Weather_Condition=Storm,Disruption=Disrupted,0.0532,0.7869822485207101,1.2846592368930951
+Weather_Condition=Storm AND Weight_Band=Medium,Disruption=Disrupted,0.0526,0.7850746268656716,1.281545260962572
+Reliability_Band=Low AND Risk_Band=Severe,Disruption=Disrupted,0.0546,0.7777777777777778,1.2696339826604273
+Distance_Band=Medium AND Risk_Band=Severe,Disruption=Disrupted,0.0522,0.7767857142857144,1.2680145515600953
+Reliability_Band=Medium AND Risk_Band=Severe,Disruption=Disrupted,0.0588,0.7616580310880828,1.2433203249887084
+Risk_Band=Severe AND Weight_Band=Light,Disruption=Disrupted,0.0622,0.7603911980440098,1.241252363767564
+Fuel_Band=Medium AND Risk_Band=Severe,Disruption=Disrupted,0.0618,0.75,1.2242899118511263
+Distance_Band=Very Long AND Risk_Band=Severe,Disruption=Disrupted,0.0552,0.75,1.2242899118511263
+Risk_Band=Severe AND Weight_Band=Heavy,Disruption=Disrupted,0.062,0.7469879518072289,1.2193730848959008
+Reliability_Band=High AND Weather_Condition=Storm,Disruption=Disrupted,0.0612,0.746341463414634,1.2183177659396571
+Risk_Band=Severe,Disruption=Disrupted,0.183,0.7445077298616761,1.2153244039531115
+Fuel_Band=High AND Risk_Band=Severe,Disruption=Disrupted,0.0594,0.7425,1.212047012732615
+Fuel_Band=Low AND Risk_Band=Severe,Disruption=Disrupted,0.0618,0.7410071942446043,1.209610176697036
+Risk_Band=Severe AND Weight_Band=Medium,Disruption=Disrupted,0.0588,0.7259259259259259,1.184991717149732
+Reliability_Band=High AND Risk_Band=Severe,Disruption=Disrupted,0.0696,0.7073170731707317,1.1546148762173223
+Reliability_Band=Low AND Risk_Band=High,Disruption=Disrupted,0.0522,0.7035040431266847,1.148390537261973

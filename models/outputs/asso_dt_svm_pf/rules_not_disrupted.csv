@@ -1,0 +1,8 @@
+Antecedent,Consequent,Support,Confidence,Lift
+Reliability_Band=High AND Weather_Condition=Clear,Disruption=Not disrupted,0.0598,0.6842105263157894,1.7661603673613562
+Weather_Condition=Clear,Disruption=Not disrupted,0.1254,0.6301507537688442,1.6266152652783794
+Reliability_Band=High AND Weather_Condition=Rain,Disruption=Not disrupted,0.0504,0.63,1.626226122870418
+Reliability_Band=High AND Risk_Band=Low,Disruption=Not disrupted,0.0616,0.6027397260273973,1.5558588694563689
+Weather_Condition=Rain,Disruption=Not disrupted,0.1134,0.5803480040941659,1.4980588644660966
+Risk_Band=Low,Disruption=Not disrupted,0.1334,0.5471698113207547,1.4124156203426812
+Weather_Condition=Fog,Disruption=Not disrupted,0.1076,0.5193050193050194,1.3404879176691258
