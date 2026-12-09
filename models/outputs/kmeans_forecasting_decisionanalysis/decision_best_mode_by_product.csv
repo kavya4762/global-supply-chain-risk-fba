@@ -1,0 +1,11 @@
+Product,Payoff,Expected value,Worst case,Max regret,Equal weight
+Automotive,Lead time,Air,Air,Air,Air
+Automotive,Disruption,Rail,Air/Rail/Road/Sea,Rail,Rail
+Electronics,Lead time,Air,Air,Air,Air
+Electronics,Disruption,Sea,Air/Rail/Road/Sea,Sea,Sea
+Perishables,Lead time,Air,Air,Air,Air
+Perishables,Disruption,Road,Air/Rail/Road/Sea,Road,Road
+Pharmaceuticals,Lead time,Air,Air,Air,Air
+Pharmaceuticals,Disruption,Rail,Air/Rail/Road/Sea,Rail,Rail
+Textiles,Lead time,Air,Air,Air,Air
+Textiles,Disruption,Sea,Air/Rail/Road/Sea,Sea,Sea
