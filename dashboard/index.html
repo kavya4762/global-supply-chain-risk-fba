@@ -1,1 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fundamentals of Business Analytics | Project Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #202a44;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 30px 7%;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 35px auto;
+            padding: 0 25px;
+        }
+
+        .project-info {
+            margin-bottom: 25px;
+        }
+
+        .project-info h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .project-info p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .dashboard {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+        }
+
+        .dashboard iframe {
+            width: 100%;
+            height: 750px;
+            border: none;
+            display: block;
+        }
+
+        .note {
+            text-align: center;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 25px;
+            }
+
+            header h1 {
+                font-size: 21px;
+            }
+
+            .container {
+                padding: 0 12px;
+            }
+
+            .dashboard {
+                padding: 5px;
+            }
+
+            .dashboard iframe {
+                height: 650px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Business Analytics Project</h1>
+        <p>Fundamentals of Business Analytics | University of Sharjah</p>
+    </header>
+
+    <main class="container">
+
+        <section class="project-info">
+            <h2>Interactive Power BI Dashboard</h2>
+            <p>
+                Explore our interactive business analytics dashboard.
+                Use the filters, slicers and visualisations to discover
+                insights from the dataset. Navigate between the two
+                report pages using the Power BI page navigation.
+            </p>
+        </section>
+
+        <section class="dashboard">
+
+            <!-- Replace this iframe with your Power BI embed code -->
+
+            <iframe
+                title="PF_MODEL"
+                src="https://app.powerbi.com/reportEmbed?reportId=03742679-eb58-4f97-8c49-a170fcb4dd82&autoAuth=true&ctid=e0ba2eba-5425-4d9b-b24b-f0f4845bcf62"
+                width="100%"
+                height="750"
+                frameborder="0"
+                allowfullscreen="true">
+            </iframe>
+
+        </section>
+
+        <p class="note">
+            Interactive dashboard powered by Microsoft Power BI.
+        </p>
+
+    </main>
+
+    <footer>
+        Fundamentals of Business Analytics | University of Sharjah
+    </footer>
+
+</body>
+</html>
+
