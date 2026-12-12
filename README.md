@@ -1,21 +1,8 @@
 # Predicting and Managing Supply Chain Disruption Risk in Global Shipping
 
-**1503520 – Fundamentals of Business Analytics | MSc Business Analytics, University of Sharjah | Fall 2026–2027**
-Instructor: Prof. M. Adel Serhani
-
 An end-to-end analytics project on 5,000 international shipments (Jan 2024 – Dec 2025). We clean and engineer the data, then apply **descriptive, predictive and prescriptive** techniques to answer: *which shipments are most exposed to disruption, why, and what can managers do about it?* Results are presented in an interactive Power BI dashboard.
 
 **Interactive dashboard:** https://kavya4762.github.io/global-supply-chain-risk-fba/
-
----
-
-## Team
-
-| Member | Student ID | Contribution |
-|---|---|---|
-| Maryam MHD Ali Sharif | U26100189 | EDA, Logistic Regression, Linear Regression, Random Forest Regressor comparison |
-| Kavya Govardanan | U26100203 | Feature Engineering, Association Rules Mining, Decision Tree, SVM, Portfolio Model, Power BI |
-| Maritza Tabina BT Rudi Bastian | U26104563 | K-means Clustering, Forecasting, Decision Analysis, Data Visualization, Power BI |
 
 ---
 
